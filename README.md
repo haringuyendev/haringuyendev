@@ -30,6 +30,7 @@ I design scalable enterprise backends with **Clean Architecture** and **Microser
 <div align="center">
   <a href="https://github.com/haringuyendev/ai-native-sdlc"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=ai-native-sdlc&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="ai-native-sdlc" /></a>
   <a href="https://github.com/haringuyendev/aura-ui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=aura-ui&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="aura-ui" /></a>
+  <a href="https://github.com/haringuyendev/context-hub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=context-hub&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="context-hub" /></a>
 </div>
 
 ---
