@@ -144,7 +144,8 @@ const frame = (w, h, body, label) =>
     const r = byName.get(name);
     if (!r) { console.warn(`no repo ${name}`); continue; }
     const lines = wrap(r.description);
-    const sy = 66 + (Math.max(lines.length, 1) - 1) * 16 + 30;
+    // every card has room for 3 description lines, so cards side by side share one height
+    const sy = 66 + 2 * 16 + 30;
     const H = sy + 20;
     let x = 25;
     const stats = [];
