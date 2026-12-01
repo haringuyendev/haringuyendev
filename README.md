@@ -28,9 +28,9 @@ I design scalable enterprise backends with **Clean Architecture** and **Microser
 ### Featured Open-Source Projects
 
 <div align="center">
-  <a href="https://github.com/haringuyendev/ai-native-sdlc"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=ai-native-sdlc&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="ai-native-sdlc" /></a>
-  <a href="https://github.com/haringuyendev/aura-ui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=aura-ui&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="aura-ui" /></a>
-  <a href="https://github.com/haringuyendev/context-hub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=haringuyendev&repo=context-hub&theme=tokyonight&border_color=38BDF8&bg_color=0D1117" alt="context-hub" /></a>
+  <a href="https://github.com/haringuyendev/ai-native-sdlc"><img src="assets/cards/pin-ai-native-sdlc.svg" alt="ai-native-sdlc" /></a>
+  <a href="https://github.com/haringuyendev/aura-ui"><img src="assets/cards/pin-aura-ui.svg" alt="aura-ui" /></a>
+  <a href="https://github.com/haringuyendev/context-hub"><img src="assets/cards/pin-context-hub.svg" alt="context-hub" /></a>
 </div>
 
 ---
@@ -79,8 +79,8 @@ I design scalable enterprise backends with **Clean Architecture** and **Microser
 ### GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=haringuyendev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haringuyendev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img height="175" src="assets/cards/stats.svg" alt="GitHub Stats" />
+  <img height="175" src="assets/cards/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -88,7 +88,7 @@ I design scalable enterprise backends with **Clean Architecture** and **Microser
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haringuyendev&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=06B6D4&point=F8FAFC&area=true" width="100%" alt="Activity Graph" />
+  <img src="assets/cards/activity.svg" width="100%" alt="Activity Graph" />
 </div>
 
 <div align="center">
